@@ -1,0 +1,18 @@
+[
+    {
+        "nome": "igor",
+        "idade": "18",
+        "curso": "eng de software",
+        "notas": [],
+        "media": 0,
+        "aprovado": false
+    },
+    {
+        "nome": "bertie",
+        "idade": "18 ",
+        "curso": "adm",
+        "notas": [],
+        "media": 0,
+        "aprovado": false
+    }
+]
